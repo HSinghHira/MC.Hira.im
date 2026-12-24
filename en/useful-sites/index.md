@@ -223,5 +223,5 @@ A curated collection of essential Minecraft websites, organized into intuitive c
   Download plenty of Minecraft Schematics straight from your Minecraft Launcher with the help of this website and their Mod.
   
 - **[MCBuildingTools](https://mcbuildingtools.com/minecraft-circle-chart/)**
-  **Circle, Sphere and Shape Generators with Block Counts**
+  **Circle, Sphere and Shape Generators with Block Counts**  
   Generate circles, spheres, domes, ovals and other build shapes with exact block counts and layer-by-layer plans, plus material calculators and building guides. Free, no sign-up.
